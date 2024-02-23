@@ -6,7 +6,8 @@
   *90% were runaway
   *1/6 runaway are human trafficked
   *80 percent are from foster home 
- * Consequences if they are not found 
+ *##  Consequences if they are not found 
+    If not found we just don't know
  * How is someone using this data
   *Adam project 
   *Preemptive actions
@@ -20,3 +21,5 @@
  * what type of data visualization
  *import / how file structure works
  *file directory 
+
+cross tab of group 
